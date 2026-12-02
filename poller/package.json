@@ -1,0 +1,10 @@
+{
+  "name": "sleeper-poller",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "poll": "node src/poll.ts",
+    "once": "node src/poll.ts --once"
+  }
+}
